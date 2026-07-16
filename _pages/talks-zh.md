@@ -41,3 +41,4 @@ alt_url: /talks/
 
 ### <span class="pub-title">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</span>
 <font size="3"><i>南洋理工大学物理与数学科学学院 MAS Seminar，新加坡，2025 年 12 月 4 日。</i></font>
+<a href="{{ site.baseurl }}/files/talks/2025-12-04-ntu-ripemd160-slides.pdf" class="btn--paper" target="_blank">slides</a>
