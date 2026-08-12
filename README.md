@@ -2,7 +2,7 @@
 
 Source files for [https://zhang-sdu.github.io](https://zhang-sdu.github.io).
 
-This site uses the Academic Pages / Minimal Mistakes Jekyll template under the MIT License. Its visual structure follows the academic homepage of Kai Hu, with personal content replaced for Zhuolong Zhang.
+This site uses the Academic Pages / Minimal Mistakes Jekyll template under the MIT License.
 
 ## Publishing
 
