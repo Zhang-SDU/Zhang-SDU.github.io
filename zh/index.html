@@ -68,6 +68,7 @@
       <nav aria-label="主导航">
         <ul class="nav-links" id="nav-links">
           <li><a href="#about" class="active">关于</a></li>
+          <li><a href="#highlights">代表突破</a></li>
           <li><a href="#honors">荣誉奖项</a></li>
           <li><a href="#research">研究方向</a></li>
           <li><a href="#news">最新动态</a></li>
@@ -96,8 +97,8 @@
     <!-- Hero / About Section -->
     <section id="about" class="hero-card">
       <div class="hero-watermark" aria-hidden="true">
-        SHA-256 :: 37/64 STEPS<br>
-        RIPEMD-160 :: SFS-COLLISION<br>
+        RIPEMD-128 :: 64/64 FULL-ROUND SFS<br>
+        SHA-256 :: 37/64 STEPS · SAND-2 :: FULL<br>
         6a09e667 bb67ae85 3c6ef372
       </div>
 
@@ -135,7 +136,7 @@
               我是<a href="https://cst.qd.sdu.edu.cn/" target="_blank" rel="noopener">山东大学网络空间安全学院</a>（青岛校区）的博士研究生，师从<a href="https://faculty.sdu.edu.cn/wangmeiqin/zh_CN/index.htm" target="_blank" rel="noopener">王美琴教授</a>。我于 2023 年进入山东大学攻读研究生学位，主要从事<strong>对称密码学分析与设计</strong>研究。
             </p>
             <p>
-              我的研究聚焦于基础对称密码原语的安全性分析与算法设计，重点围绕 <strong>SHA-256、RIPEMD-160</strong> 等国际标准密码杂凑函数（哈希函数）以及现代分组密码开展深入研究。通过将<strong>自动化约束求解建模（SAT/SMT、MILP）</strong>与精细的<strong>差分路径构造、碰撞攻击及消息修改（自由度利用）技术</strong>有机结合，致力于探索对称密码算法的精确安全边界并为高安全原语设计提供支撑；相关第一作者研究成果已发表于密码学国际三大旗舰会议之二的 <strong>EUROCRYPT 2026</strong> 与 <strong>ASIACRYPT 2025</strong>。
+              我的研究聚焦于基础对称密码原语的安全性分析与高安全算法设计，重点围绕 <strong>SHA-256、RIPEMD-128、RIPEMD-160</strong> 等国际标准密码杂凑函数以及现代分组密码开展深入探索。通过将<strong>自动化约束求解建模（SAT/SMT、MILP）</strong>与精细的<strong>差分路径构造、碰撞攻击及消息修改（自由度利用）技术</strong>有机结合，已成功攻破 <strong>RIPEMD-128</strong>（给出<strong>首个全轮 64 步半自由起始 SFS 实际碰撞攻击</strong>）与分组密码 <strong>SAND-2</strong>（全轮区分与密钥恢复攻击），并持续推进 <strong>SHA-256（37 步）</strong>与 <strong>RIPEMD-160</strong> 的碰撞分析前沿；相关第一作者成果发表于 <strong>EUROCRYPT 2026</strong> 与 <strong>ASIACRYPT 2025</strong> 等密码学国际旗舰会议。
             </p>
           </div>
 
@@ -161,6 +162,63 @@
             </a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Cryptanalytic Highlights -->
+    <section id="highlights" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">密码分析代表性突破</h2>
+        </div>
+        <span class="section-subtitle">Broken Primitives &amp; Cryptanalytic Records</span>
+      </div>
+
+      <div class="milestones-grid">
+        <article class="milestone-card milestone-card--broken">
+          <div class="milestone-top">
+            <span class="milestone-cipher">RIPEMD-128</span>
+            <span class="milestone-status milestone-status--broken">64 / 64 步 · 全轮攻破</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill milestone-bar__fill--full" style="width: 100%"></div>
+          </div>
+          <p class="milestone-desc">实现 ISO/IEC 国际标准杂凑函数 RIPEMD-128 的<strong>首个全轮（64 步）半自由起始（SFS）实际碰撞攻击</strong>，给出可验证的实值碰撞消息对。</p>
+        </article>
+
+        <article class="milestone-card milestone-card--broken">
+          <div class="milestone-top">
+            <span class="milestone-cipher">SAND-2</span>
+            <span class="milestone-status milestone-status--broken">Full-Round · 全轮攻破</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill milestone-bar__fill--full" style="width: 100%"></div>
+          </div>
+          <p class="milestone-desc">构造覆盖全轮的差分区分器并完成<strong>全轮密钥恢复攻击</strong>，彻底攻破轻量级分组密码 SAND-2 的全轮理论安全边界（Inscrypt 2023）。</p>
+        </article>
+
+        <article class="milestone-card">
+          <div class="milestone-top">
+            <span class="milestone-cipher">SHA-256</span>
+            <span class="milestone-status milestone-status--frontier">37 / 64 步 · EUROCRYPT '26</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill" style="width: 58%"></div>
+          </div>
+          <p class="milestone-desc">提出改进的差分路线自动化搜索方法，推进国际主流杂凑标准 SHA-256 至 <strong>37 步碰撞攻击</strong>（EUROCRYPT 2026）。</p>
+        </article>
+
+        <article class="milestone-card">
+          <div class="milestone-top">
+            <span class="milestone-cipher">RIPEMD-160</span>
+            <span class="milestone-status milestone-status--frontier">SFS 碰撞 · ASIACRYPT '25</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill" style="width: 68%"></div>
+          </div>
+          <p class="milestone-desc">改进双分支消息修改与自由度利用策略，显著提升双分支杂凑函数 RIPEMD-160 的<strong>半自由起始（SFS）碰撞攻击</strong>结果（ASIACRYPT 2025）。</p>
+        </article>
       </div>
     </section>
 
@@ -249,11 +307,11 @@
             </div>
             <h3 class="research-card__title">哈希函数与分组密码分析</h3>
           </div>
-          <p class="research-card__desc">针对 ARX 及布尔结构密码杂凑函数（如 SHA-2 家族、RIPEMD-160）与现代分组密码开展深入的抗碰撞性与抗差分安全性评估。</p>
+          <p class="research-card__desc">针对 ARX 及布尔结构密码杂凑函数（如 SHA-256、RIPEMD-128/160）与现代分组密码（如 SAND-2）开展深入的抗碰撞性与抗差分安全性评估。</p>
           <div class="research-tags">
             <span class="research-tag">SHA-256</span>
-            <span class="research-tag">RIPEMD-160</span>
-            <span class="research-tag">ARX / Block Ciphers</span>
+            <span class="research-tag">RIPEMD-128 / 160</span>
+            <span class="research-tag">SAND-2</span>
           </div>
         </article>
 

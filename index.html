@@ -68,6 +68,7 @@
       <nav aria-label="Primary Navigation">
         <ul class="nav-links" id="nav-links">
           <li><a href="#about" class="active">About</a></li>
+          <li><a href="#highlights">Highlights</a></li>
           <li><a href="#honors">Honors</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#news">News</a></li>
@@ -96,8 +97,8 @@
     <!-- Hero / About Section -->
     <section id="about" class="hero-card">
       <div class="hero-watermark" aria-hidden="true">
-        SHA-256 :: 37/64 STEPS<br>
-        RIPEMD-160 :: SFS-COLLISION<br>
+        RIPEMD-128 :: 64/64 FULL-ROUND SFS<br>
+        SHA-256 :: 37/64 STEPS · SAND-2 :: FULL<br>
         6a09e667 bb67ae85 3c6ef372
       </div>
 
@@ -135,7 +136,7 @@
               I am a Ph.D. candidate at the <a href="https://cst.qd.sdu.edu.cn/" target="_blank" rel="noopener">School of Cyber Science and Technology, Shandong University</a> (Qingdao Campus), fortunate to be advised by <a href="https://faculty.sdu.edu.cn/wangmeiqin/en/index.htm" target="_blank" rel="noopener">Prof. Meiqin Wang</a>. Since joining Shandong University in 2023, my research has focused on the <strong>analysis and design of symmetric-key cryptography</strong>.
             </p>
             <p>
-              My work investigates both the concrete security evaluation and principled design of symmetric-key primitives—particularly standardized cryptographic hash functions such as <strong>SHA-256</strong> and <strong>RIPEMD-160</strong>, alongside modern block ciphers. By uniting <strong>automated constraint-solving trail search (SAT/SMT, MILP)</strong> with dedicated <strong>differential cryptanalysis, collision attacks, and message-modification techniques</strong>, my first-author works have been published at premier IACR flagship conferences including <strong>EUROCRYPT 2026</strong> and <strong>ASIACRYPT 2025</strong>.
+              My work investigates both the concrete security evaluation and principled design of symmetric-key primitives—particularly standardized cryptographic hash functions (<strong>SHA-256</strong>, <strong>RIPEMD-128</strong>, <strong>RIPEMD-160</strong>) and modern block ciphers. By uniting <strong>automated constraint-solving trail search (SAT/SMT, MILP)</strong> with dedicated <strong>differential cryptanalysis, collision attacks, and message-modification techniques</strong>, I have achieved full-round cryptanalytic breaks on <strong>RIPEMD-128</strong> (the <strong>first practical full-round 64-step semi-free-start collision attack</strong>) and the block cipher <strong>SAND-2</strong> (full-round distinguishing and key-recovery attacks), alongside advancing collision attacks on <strong>37-step SHA-256</strong> and <strong>RIPEMD-160</strong>. My first-author works appear at premier IACR flagship venues including <strong>EUROCRYPT 2026</strong> and <strong>ASIACRYPT 2025</strong>.
             </p>
           </div>
 
@@ -161,6 +162,63 @@
             </a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Cryptanalytic Highlights -->
+    <section id="highlights" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">Cryptanalytic Highlights</h2>
+        </div>
+        <span class="section-subtitle">Full-Round Breaks &amp; Frontier Records</span>
+      </div>
+
+      <div class="milestones-grid">
+        <article class="milestone-card milestone-card--broken">
+          <div class="milestone-top">
+            <span class="milestone-cipher">RIPEMD-128</span>
+            <span class="milestone-status milestone-status--broken">64 / 64 Steps · Broken</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill milestone-bar__fill--full" style="width: 100%"></div>
+          </div>
+          <p class="milestone-desc">Achieved the <strong>first practical full-round (64-step) semi-free-start (SFS) collision attack</strong> on the ISO/IEC standardized hash function RIPEMD-128 with verified colliding message pairs.</p>
+        </article>
+
+        <article class="milestone-card milestone-card--broken">
+          <div class="milestone-top">
+            <span class="milestone-cipher">SAND-2</span>
+            <span class="milestone-status milestone-status--broken">Full-Round · Broken</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill milestone-bar__fill--full" style="width: 100%"></div>
+          </div>
+          <p class="milestone-desc">Constructed full-round differential distinguishers and mounted <strong>full-round key-recovery attacks</strong> breaking the full security margin of the block cipher SAND-2 (Inscrypt 2023).</p>
+        </article>
+
+        <article class="milestone-card">
+          <div class="milestone-top">
+            <span class="milestone-cipher">SHA-256</span>
+            <span class="milestone-status milestone-status--frontier">37 / 64 Steps · EUROCRYPT '26</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill" style="width: 58%"></div>
+          </div>
+          <p class="milestone-desc">Advanced collision attacks on SHA-256 up to <strong>37 steps</strong> via improved automated differential trail search frameworks (EUROCRYPT 2026).</p>
+        </article>
+
+        <article class="milestone-card">
+          <div class="milestone-top">
+            <span class="milestone-cipher">RIPEMD-160</span>
+            <span class="milestone-status milestone-status--frontier">SFS Collision · ASIACRYPT '25</span>
+          </div>
+          <div class="milestone-bar" aria-hidden="true">
+            <div class="milestone-bar__fill" style="width: 68%"></div>
+          </div>
+          <p class="milestone-desc">Improved dual-branch message modification and degree-of-freedom utilization to advance <strong>semi-free-start collision attacks</strong> on RIPEMD-160 (ASIACRYPT 2025).</p>
+        </article>
       </div>
     </section>
 
@@ -249,11 +307,11 @@
             </div>
             <h3 class="research-card__title">Cryptanalysis of Hash Functions &amp; Block Ciphers</h3>
           </div>
-          <p class="research-card__desc">Evaluating the collision and differential security margins of ARX and Boolean hash primitives (e.g., SHA-256, RIPEMD-160) and modern lightweight block ciphers.</p>
+          <p class="research-card__desc">Evaluating the collision and differential security margins of ARX and Boolean hash primitives (e.g., SHA-256, RIPEMD-128/160) and modern block ciphers (e.g., SAND-2).</p>
           <div class="research-tags">
             <span class="research-tag">SHA-256</span>
-            <span class="research-tag">RIPEMD-160</span>
-            <span class="research-tag">ARX / Block Ciphers</span>
+            <span class="research-tag">RIPEMD-128 / 160</span>
+            <span class="research-tag">SAND-2</span>
           </div>
         </article>
 
