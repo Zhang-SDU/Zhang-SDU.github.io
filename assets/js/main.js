@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Zhuolong Zhang Homepage — Theme, Copy-to-Clipboard, BibTeX, ScrollSpy
+   Zhuolong Zhang Homepage — Theme, Copy, BibTeX, News Expand, ScrollSpy, Reveal
    ========================================================================== */
 
 (function () {
@@ -111,12 +111,39 @@
       });
     });
 
-    // 7. ScrollSpy for Top Navigation
+    // 7. News Expand / Collapse Toggle
+    const newsBtn = document.getElementById("news-toggle-btn");
+    if (newsBtn) {
+      const hiddenItems = document.querySelectorAll(".news-item.news-extra");
+      let expanded = false;
+      newsBtn.addEventListener("click", function () {
+        expanded = !expanded;
+        hiddenItems.forEach(function (item) {
+          item.classList.toggle("news-hidden", !expanded);
+        });
+        const label = newsBtn.querySelector("span");
+        if (label) {
+          label.textContent = expanded
+            ? newsBtn.getAttribute("data-less")
+            : newsBtn.getAttribute("data-more");
+        }
+      });
+    }
+
+    // 8. ScrollSpy & Back-to-Top Button
     const sections = document.querySelectorAll("section[id]");
     const navItems = document.querySelectorAll(".nav-links a[href^='#']");
-    if (sections.length && navItems.length) {
-      function onScroll() {
-        const scrollPos = window.scrollY + 120;
+    const backTopBtn = document.getElementById("back-to-top");
+
+    if (backTopBtn) {
+      backTopBtn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+
+    function onScroll() {
+      const scrollPos = window.scrollY + 130;
+      if (sections.length && navItems.length) {
         let currentId = sections[0].id;
         sections.forEach(function (sec) {
           if (sec.offsetTop <= scrollPos) {
@@ -127,8 +154,33 @@
           a.classList.toggle("active", a.getAttribute("href") === "#" + currentId);
         });
       }
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
+      if (backTopBtn) {
+        backTopBtn.classList.toggle("visible", window.scrollY > 420);
+      }
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    // 9. Subtle Section Entrance Reveal
+    if ("IntersectionObserver" in window && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      const targets = document.querySelectorAll(".section");
+      targets.forEach(function (el) {
+        el.classList.add("reveal-ready");
+      });
+      const observer = new IntersectionObserver(
+        function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("revealed");
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+      );
+      targets.forEach(function (el) {
+        observer.observe(el);
+      });
     }
   });
 })();

@@ -462,13 +462,24 @@ a:hover {
 .chip {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 4px 10px;
+  gap: 6px;
+  padding: 5px 11px;
   border-radius: 8px;
-  font-size: 0.77rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  line-height: 1.3;
-  white-space: nowrap;
+  line-height: 1.35;
+}
+
+.chip svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.chip--crimson {
+  background: var(--accent-sdu-soft);
+  border: 1px solid var(--accent-sdu-border);
+  color: var(--accent-sdu);
 }
 
 .chip--gold {
@@ -638,11 +649,23 @@ a:hover {
 }
 
 .milestone-cipher {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-family: var(--font-mono);
   font-size: 1.08rem;
   font-weight: 700;
   color: var(--text-primary);
   letter-spacing: -0.01em;
+  transition: color 0.18s ease;
+}
+
+a.milestone-cipher:hover {
+  color: var(--accent-primary);
+}
+
+.milestone-card--broken a.milestone-cipher:hover {
+  color: var(--accent-sdu);
 }
 
 .milestone-status {
@@ -916,9 +939,36 @@ a:hover {
   padding-top: 2px;
 }
 
-.news-item:last-child {
-  border-bottom: none;
-  padding-bottom: 2px;
+.news-item.news-hidden {
+  display: none;
+}
+
+.news-toggle-wrap {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.news-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.news-toggle-btn:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  background: var(--bg-elevated);
 }
 
 .news-date {
@@ -1092,10 +1142,31 @@ a:hover {
 }
 
 .pub-venue-detail {
-  margin: 0 0 14px;
+  margin: 0 0 11px;
   font-size: 0.88rem;
   color: var(--text-muted);
   font-style: italic;
+}
+
+.pub-highlight {
+  margin: 0 0 14px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  background: var(--bg-subtle);
+  border-left: 3px solid var(--accent-primary);
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.58;
+}
+
+.pub-highlight--break {
+  border-left-color: var(--accent-sdu);
+  background: linear-gradient(90deg, var(--accent-sdu-soft) 0%, var(--bg-subtle) 100%);
+}
+
+.pub-highlight strong {
+  color: var(--text-primary);
+  font-weight: 600;
 }
 
 .pub-actions {
@@ -1349,9 +1420,19 @@ a:hover {
 }
 
 .talk-loc {
-  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.81rem;
   color: var(--text-muted);
   font-weight: 500;
+}
+
+.talk-loc svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  color: var(--text-muted);
 }
 
 .talk-title {
@@ -1410,6 +1491,89 @@ a:hover {
 .toast.show {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
+}
+
+/* Back to Top Floating Button */
+.back-to-top {
+  position: fixed;
+  right: 26px;
+  bottom: 26px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  box-shadow: var(--shadow-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: all 0.22s ease;
+  z-index: 90;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  transform: translateY(-2px);
+}
+
+/* Subtle Scroll Reveal */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-ready.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Clean Print / Academic CV Stylesheet */
+@media print {
+  .navbar,
+  .ambient-bg,
+  .back-to-top,
+  .toast,
+  .news-toggle-wrap,
+  .pub-actions {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+  .container {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+  .hero-card,
+  .milestone-card,
+  .honor-card,
+  .research-card,
+  .news-box,
+  .pub-card,
+  .project-card,
+  .talk-card {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+  .news-item.news-hidden {
+    display: grid !important;
+  }
 }
 
 /* ==========================================================================

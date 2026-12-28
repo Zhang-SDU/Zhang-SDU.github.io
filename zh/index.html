@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>张卓龙 · Zhuolong Zhang | 山东大学网络空间安全学院</title>
-  <meta name="description" content="张卓龙（Zhuolong Zhang），山东大学网络空间安全学院博士研究生，师从王美琴教授，主要从事对称密码学分析与设计研究。">
+  <meta name="description" content="张卓龙（Zhuolong Zhang），山东大学网络空间安全学院、密码与数字经济安全全国重点实验室博士研究生，师从王美琴教授，主要从事对称密码学分析与设计研究。">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="张卓龙 · Zhuolong Zhang">
@@ -42,10 +42,16 @@
     "name": "张卓龙",
     "alternateName": "Zhuolong Zhang",
     "url": "https://zhang-sdu.github.io/zh/",
-    "affiliation": {
-      "@type": "Organization",
-      "name": "山东大学网络空间安全学院"
-    },
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "name": "山东大学网络空间安全学院"
+      },
+      {
+        "@type": "Organization",
+        "name": "密码与数字经济安全全国重点实验室"
+      }
+    ],
     "sameAs": [
       "https://scholar.google.com/citations?user=fvBZw0oAAAAJ",
       "https://orcid.org/0009-0005-3643-5043",
@@ -69,12 +75,12 @@
         <ul class="nav-links" id="nav-links">
           <li><a href="#about" class="active">关于</a></li>
           <li><a href="#highlights">代表突破</a></li>
-          <li><a href="#honors">荣誉奖项</a></li>
-          <li><a href="#research">研究方向</a></li>
-          <li><a href="#news">最新动态</a></li>
           <li><a href="#publications">代表论文</a></li>
+          <li><a href="#honors">荣誉奖项</a></li>
           <li><a href="#projects">科研项目</a></li>
           <li><a href="#talks">学术报告</a></li>
+          <li><a href="#research">研究方向</a></li>
+          <li><a href="#news">最新动态</a></li>
         </ul>
       </nav>
 
@@ -99,8 +105,8 @@
     <section id="about" class="hero-card">
       <div class="hero-watermark" aria-hidden="true">
         RIPEMD-128 :: 64/64 FULL-ROUND SFS<br>
-        SHA-256 :: 37/64 STEPS · SAND-2 :: FULL<br>
-        6a09e667 bb67ae85 3c6ef372
+        SHA-256 :: 37/64 STEPS · RIPEMD-160 :: 44/80<br>
+        6a09e667 bb67ae85 3c6ef372 a54ff53a
       </div>
 
       <div class="hero-grid">
@@ -117,7 +123,7 @@
         <div class="hero-content">
           <div class="affiliation-badge">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <span>山东大学网络空间安全学院 · 对称密码学课题组</span>
+            <span>山东大学网络空间安全学院 · 密码与数字经济安全全国重点实验室</span>
           </div>
 
           <h1 class="hero-name">
@@ -126,18 +132,28 @@
           <p class="hero-role">博士研究生 · 导师：<a href="https://faculty.sdu.edu.cn/wangmeiqin/zh_CN/index.htm" target="_blank" rel="noopener">王美琴 教授</a></p>
 
           <div class="highlight-strip">
-            <span class="chip chip--gold">🏆 中国科协青年科技人才培育工程博士生专项计划 (2026)</span>
-            <span class="chip chip--gold">🏆 博士生国家奖学金 (2026)</span>
+            <span class="chip chip--gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              中国科协青年科技人才培育工程博士生专项计划 (2026)
+            </span>
+            <span class="chip chip--gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              博士生国家奖学金 (2026)
+            </span>
+            <span class="chip chip--crimson">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+              全轮攻破 RIPEMD-128 &amp; SAND-2
+            </span>
             <span class="chip chip--crypto">EUROCRYPT '26</span>
             <span class="chip chip--crypto">ASIACRYPT '25</span>
           </div>
 
           <div class="hero-bio">
             <p>
-              我是<a href="https://cst.qd.sdu.edu.cn/" target="_blank" rel="noopener">山东大学网络空间安全学院</a>（青岛校区）的博士研究生，师从<a href="https://faculty.sdu.edu.cn/wangmeiqin/zh_CN/index.htm" target="_blank" rel="noopener">王美琴教授</a>。我于 2023 年进入山东大学攻读研究生学位，主要从事<strong>对称密码学分析与设计</strong>研究。
+              我是<a href="https://cst.qd.sdu.edu.cn/" target="_blank" rel="noopener">山东大学网络空间安全学院</a>（青岛校区）及<strong>密码与数字经济安全全国重点实验室</strong>的博士研究生，师从<a href="https://faculty.sdu.edu.cn/wangmeiqin/zh_CN/index.htm" target="_blank" rel="noopener">王美琴教授</a>。我于 2023 年进入山东大学攻读研究生学位，主要从事<strong>对称密码学分析与设计</strong>研究。
             </p>
             <p>
-              我的研究聚焦于基础对称密码原语的安全性分析与高安全算法设计，重点围绕 <strong>SHA-256、RIPEMD-128、RIPEMD-160</strong> 等国际标准密码杂凑函数以及现代分组密码开展深入探索。通过将<strong>自动化约束求解建模（SAT/SMT、MILP）</strong>与精细的<strong>差分路径构造、碰撞攻击及消息修改（自由度利用）技术</strong>有机结合，已成功攻破 <strong>RIPEMD-128</strong>（给出<strong>首个全轮 64 步半自由起始 SFS 实际碰撞攻击</strong>）与分组密码 <strong>SAND-2</strong>（全轮区分与密钥恢复攻击），并持续推进 <strong>SHA-256（37 步）</strong>与 <strong>RIPEMD-160</strong> 的碰撞分析前沿；相关第一作者成果发表于 <strong>EUROCRYPT 2026</strong> 与 <strong>ASIACRYPT 2025</strong> 等密码学国际旗舰会议。
+              我的研究致力于探索基础对称密码原语的精确安全边界与高安全算法设计准则，重点围绕 <strong>SHA-256、RIPEMD-128、RIPEMD-160</strong> 等国际标准密码杂凑函数以及现代分组密码开展深入攻关。通过将<strong>自动化约束求解建模（SAT/SMT、MILP）</strong>与精细的<strong>差分路径构造、碰撞攻击及消息修改（自由度利用）技术</strong>深度融合，已成功攻破 <strong>RIPEMD-128</strong>（给出<strong>首个全轮 64 步半自由起始 SFS 实际碰撞攻击</strong>）与分组密码 <strong>SAND-2</strong>（全轮区分与密钥恢复攻击），并将 <strong>SHA-256</strong> 碰撞攻击推进至 <strong>37 步</strong>（打破 12 年步数停滞纪录）、<strong>RIPEMD-160</strong> SFS 碰撞推进至 <strong>44 步</strong>；相关第一作者论文发表于 <strong>EUROCRYPT 2026</strong> 与 <strong>ASIACRYPT 2025</strong> 等密码学国际旗舰会议。
             </p>
           </div>
 
@@ -173,52 +189,253 @@
           <span class="section-accent"></span>
           <h2 class="section-title">密码分析代表性突破</h2>
         </div>
-        <span class="section-subtitle">Broken Primitives &amp; Cryptanalytic Records</span>
+        <span class="section-subtitle">Full-Round Breaks &amp; Cryptanalytic Records</span>
       </div>
 
       <div class="milestones-grid">
         <article class="milestone-card milestone-card--broken">
           <div class="milestone-top">
             <a class="milestone-cipher" href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">RIPEMD-128 ↗</a>
-            <span class="milestone-status milestone-status--broken">64 / 64 步 · 全轮攻破</span>
+            <span class="milestone-status milestone-status--broken">64 / 64 步 · 全轮实际碰撞</span>
           </div>
           <div class="milestone-bar" aria-hidden="true">
             <div class="milestone-bar__fill milestone-bar__fill--full" style="width: 100%"></div>
           </div>
-          <p class="milestone-desc">实现 ISO/IEC 国际标准杂凑函数 RIPEMD-128 的<strong>首个全轮（64 步）半自由起始（SFS）实际碰撞攻击</strong>，给出可验证的实值碰撞消息对（<a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">ePrint 2026/3251</a>）。</p>
+          <p class="milestone-desc">打破 EUROCRYPT '13 保持 13 年的理论纪录，在极小内存下<strong>约 2.7 小时</strong>搜出 ISO/IEC 10118-3 标准杂凑函数 RIPEMD-128 <strong>首个全轮（64 步）半自由起始（SFS）实值碰撞对</strong>。</p>
         </article>
 
         <article class="milestone-card milestone-card--broken">
           <div class="milestone-top">
-            <span class="milestone-cipher">SAND-2</span>
-            <span class="milestone-status milestone-status--broken">Full-Round · 全轮攻破</span>
+            <a class="milestone-cipher" href="https://eprint.iacr.org/2023/1697" target="_blank" rel="noopener">SAND-2 ↗</a>
+            <span class="milestone-status milestone-status--broken">Full-Round · 全轮密钥恢复</span>
           </div>
           <div class="milestone-bar" aria-hidden="true">
             <div class="milestone-bar__fill milestone-bar__fill--full" style="width: 100%"></div>
           </div>
-          <p class="milestone-desc">构造覆盖全轮的差分区分器并完成<strong>全轮密钥恢复攻击</strong>，彻底攻破轻量级分组密码 SAND-2 的全轮理论安全边界（Inscrypt 2023）。</p>
+          <p class="milestone-desc">发现异构轮函数与比特置换混用引发的迭代高概率线性与差分相关性，在单密钥设置下以 <strong>2<sup>48.23</sup></strong> 复杂度完成<strong>全轮密钥恢复攻击</strong>，攻破 SAND-2 全轮安全性。</p>
         </article>
 
         <article class="milestone-card">
           <div class="milestone-top">
-            <span class="milestone-cipher">SHA-256</span>
+            <a class="milestone-cipher" href="https://eprint.iacr.org/2026/232" target="_blank" rel="noopener">SHA-256 ↗</a>
             <span class="milestone-status milestone-status--frontier">37 / 64 步 · EUROCRYPT '26</span>
           </div>
           <div class="milestone-bar" aria-hidden="true">
-            <div class="milestone-bar__fill" style="width: 58%"></div>
+            <div class="milestone-bar__fill" style="width: 57.8%"></div>
           </div>
-          <p class="milestone-desc">提出改进的差分路线自动化搜索方法，推进国际主流杂凑标准 SHA-256 至 <strong>37 步碰撞攻击</strong>（EUROCRYPT 2026）。</p>
+          <p class="milestone-desc">提出局部碰撞自动搜索与精确布尔比特条件建模，将 NIST 标准 SHA-256 碰撞攻击由 31 步一举推进至 <strong>37 步</strong>，实现 <strong>12 年来首次攻击步数突破（+6 步）</strong>。</p>
         </article>
 
         <article class="milestone-card">
           <div class="milestone-top">
-            <span class="milestone-cipher">RIPEMD-160</span>
-            <span class="milestone-status milestone-status--frontier">SFS 碰撞 · ASIACRYPT '25</span>
+            <a class="milestone-cipher" href="https://eprint.iacr.org/2025/1531" target="_blank" rel="noopener">RIPEMD-160 ↗</a>
+            <span class="milestone-status milestone-status--frontier">44 / 80 步 · ASIACRYPT '25</span>
           </div>
           <div class="milestone-bar" aria-hidden="true">
-            <div class="milestone-bar__fill" style="width: 68%"></div>
+            <div class="milestone-bar__fill" style="width: 55%"></div>
           </div>
-          <p class="milestone-desc">改进双分支消息修改与自由度利用策略，显著提升双分支杂凑函数 RIPEMD-160 的<strong>半自由起始（SFS）碰撞攻击</strong>结果（ASIACRYPT 2025）。</p>
+          <p class="milestone-desc">首次将差分簇效应引入 SFS 碰撞分析并结合专用消息修改技术，首次实现 <strong>44 步有效 SFS 碰撞攻击</strong>，并首次在实际时间内给出 41 步与 42 步实值碰撞对。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">代表性论文</h2>
+        </div>
+        <span class="section-subtitle">全部一作成果 · 完整列表参见 <a href="https://scholar.google.com/citations?user=fvBZw0oAAAAJ" target="_blank" rel="noopener">Google 学术 ↗</a></span>
+      </div>
+
+      <div class="pub-list">
+        <!-- RIPEMD-128 Full SFS Collision (ePrint 2026/3251) -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge">IACR ePrint 2026/3251</span>
+            <span class="tier-tag">全轮实际碰撞突破 · Preprint</span>
+            <span class="pub-year-tag">2026</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">The First Practical Semi-Free-Start Collision for Full RIPEMD-128</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Shiyao Chen, Guowei Liu, Chenhao Jia, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            Cryptology ePrint Archive, Paper 2026/3251, 2026.
+          </p>
+          <p class="pub-highlight pub-highlight--break">
+            <strong>核心突破：</strong>将 EUROCRYPT 2013 提出的 2<sup>61.57</sup> 理论复杂度降至实际可解范畴，仅用约 2.7 小时与可忽略内存给出全轮（64 步）RIPEMD-128 首个半自由起始实值碰撞对。
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/3251.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2026/3251</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-rmd128">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-rmd128">
+            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
+<pre>@misc{cryptoeprint:2026/3251,
+  author       = {Zhuolong Zhang and Shiyao Chen and Guowei Liu and Chenhao Jia and Meiqin Wang},
+  title        = {The First Practical Semi-Free-Start Collision for Full {RIPEMD-128}},
+  howpublished = {Cryptology {ePrint} Archive, Paper 2026/3251},
+  year         = {2026},
+  url          = {https://eprint.iacr.org/2026/3251}
+}</pre>
+          </div>
+        </article>
+
+        <!-- EUROCRYPT 2026 -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge">EUROCRYPT 2026</span>
+            <span class="tier-tag">IACR 三大旗舰 · CCF-A</span>
+            <span class="pub-year-tag">2026</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2026/232" target="_blank" rel="noopener">Collision Attacks on SHA-256 up to 37 Steps with Improved Trail Search</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Muzhou Li, Lei Gao, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            45th Annual International Conference on the Theory and Applications of Cryptographic Techniques (EUROCRYPT 2026), pp. 91&ndash;120.
+          </p>
+          <p class="pub-highlight">
+            <strong>核心贡献：</strong>攻克消息扩展局部碰撞自动构造与布尔函数精确比特条件建模两大难题，实现 SHA-256 碰撞攻击自 2013 年（31 步）以来 <strong>12 年首次步数突破（推进至 37 步）</strong>。
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/232.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/232" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2026/232</span>
+            </a>
+            <a class="pub-btn" href="/files/talks/2026-03-12-besti-sha256-slides.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span>报告 PPT</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-ec26">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-ec26">
+            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
+<pre>@inproceedings{ZhangLGW26,
+  author    = {Zhuolong Zhang and Muzhou Li and Lei Gao and Meiqin Wang},
+  title     = {Collision Attacks on {SHA-256} up to 37 Steps with Improved Trail Search},
+  booktitle = {Advances in Cryptology -- {EUROCRYPT} 2026},
+  pages     = {91--120},
+  year      = {2026}
+}</pre>
+          </div>
+        </article>
+
+        <!-- ASIACRYPT 2025 -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge">ASIACRYPT 2025</span>
+            <span class="tier-tag">IACR 三大旗舰</span>
+            <span class="pub-year-tag">2025</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2025/1531" target="_blank" rel="noopener">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Muzhou Li, Haoyang Wang, Shiqi Hou, Wei Wang, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            31st Annual International Conference on the Theory and Application of Cryptology and Information Security (ASIACRYPT 2025), pp. 221&ndash;252.
+          </p>
+          <p class="pub-highlight">
+            <strong>核心贡献：</strong>构建全局概率目标函数并首次结合差分簇效应与专用消息修改策略，给出 <strong>44 步 RIPEMD-160 首个有效 SFS 碰撞攻击</strong>及 41/42 步首个实值碰撞对。
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2025/1531.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2025/1531" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2025/1531</span>
+            </a>
+            <a class="pub-btn" href="/files/talks/2026-05-24-cryptography-salon-ripemd160-slides.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span>报告 PPT</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-ac25">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-ac25">
+            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
+<pre>@inproceedings{ZhangLWHWW25,
+  author    = {Zhuolong Zhang and Muzhou Li and Haoyang Wang and Shiqi Hou and Wei Wang and Meiqin Wang},
+  title     = {Improved Semi-Free-Start Collision Attacks on {RIPEMD-160}},
+  booktitle = {Advances in Cryptology -- {ASIACRYPT} 2025},
+  pages     = {221--252},
+  year      = {2025}
+}</pre>
+          </div>
+        </article>
+
+        <!-- Inscrypt 2023 -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge venue-badge--secondary">Inscrypt 2023</span>
+            <span class="tier-tag">全轮密钥恢复攻破</span>
+            <span class="pub-year-tag">2023</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2023/1697" target="_blank" rel="noopener">Full Round Distinguishing and Key-Recovery Attacks on SAND-2</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Shiyao Chen, Wei Wang, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            19th International Conference on Information Security and Cryptology (Inscrypt 2023), pp. 230&ndash;250.
+          </p>
+          <p class="pub-highlight pub-highlight--break">
+            <strong>核心突破：</strong>揭示半字节轮函数与比特级置换混用引发的迭代线性与差分相关性，在单密钥模型下完成全轮区分与全轮密钥恢复攻击（线性复杂度 2<sup>48.23</sup>），从设计视角阐明异构组件混用风险。
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2023/1697.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2023/1697" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2023/1697</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-ins23">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-ins23">
+            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
+<pre>@inproceedings{ZhangCWW23,
+  author    = {Zhuolong Zhang and Shiyao Chen and Wei Wang and Meiqin Wang},
+  title     = {Full Round Distinguishing and Key-Recovery Attacks on {SAND-2}},
+  booktitle = {Information Security and Cryptology -- {Inscrypt} 2023},
+  pages     = {230--250},
+  year      = {2023}
+}</pre>
+          </div>
         </article>
       </div>
     </section>
@@ -290,343 +507,6 @@
       </div>
     </section>
 
-    <!-- Research Interests -->
-    <section id="research" class="section">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-accent"></span>
-          <h2 class="section-title">研究方向</h2>
-        </div>
-        <span class="section-subtitle">Symmetric-Key Cryptanalysis &amp; Design</span>
-      </div>
-
-      <div class="research-grid">
-        <article class="research-card">
-          <div class="research-card__top">
-            <div class="research-card__icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            </div>
-            <h3 class="research-card__title">哈希函数与分组密码分析</h3>
-          </div>
-          <p class="research-card__desc">针对 ARX 及布尔结构密码杂凑函数（如 SHA-256、RIPEMD-128/160）与现代分组密码（如 SAND-2）开展深入的抗碰撞性与抗差分安全性评估。</p>
-          <div class="research-tags">
-            <span class="research-tag">SHA-256</span>
-            <span class="research-tag">RIPEMD-128 / 160</span>
-            <span class="research-tag">SAND-2</span>
-          </div>
-        </article>
-
-        <article class="research-card">
-          <div class="research-card__top">
-            <div class="research-card__icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </div>
-            <h3 class="research-card__title">差分路径自动化搜索</h3>
-          </div>
-          <p class="research-card__desc">结合 SAT/SMT、混合整数线性规划（MILP）等形式化约束求解方法，构建面向高非线性强扩散步骤的广义带符号差分路线自动化搜索框架。</p>
-          <div class="research-tags">
-            <span class="research-tag">SAT / SMT</span>
-            <span class="research-tag">MILP</span>
-            <span class="research-tag">Signed Differential Trails</span>
-          </div>
-        </article>
-
-        <article class="research-card">
-          <div class="research-card__top">
-            <div class="research-card__icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-            </div>
-            <h3 class="research-card__title">碰撞攻击与消息修改技术</h3>
-          </div>
-          <p class="research-card__desc">研究实值碰撞与半自由起始（SFS）碰撞攻击中的条件消解机制、跨步消息修改技术以及消息字自由度的高效利用策略。</p>
-          <div class="research-tags">
-            <span class="research-tag">Collision Attacks</span>
-            <span class="research-tag">Message Modification</span>
-            <span class="research-tag">DoF Utilization</span>
-          </div>
-        </article>
-
-        <article class="research-card">
-          <div class="research-card__top">
-            <div class="research-card__icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-            </div>
-            <h3 class="research-card__title">对称密码原语安全性分析与设计</h3>
-          </div>
-          <p class="research-card__desc">探索全轮区分器构造、密钥恢复攻击与可证明安全边界刻画，为新一代高性能、高安全对称密码算法设计提供理论支撑。</p>
-          <div class="research-tags">
-            <span class="research-tag">Key Recovery</span>
-            <span class="research-tag">Distinguishers</span>
-            <span class="research-tag">Security Margins</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- News Timeline -->
-    <section id="news" class="section">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-accent"></span>
-          <h2 class="section-title">最新动态</h2>
-        </div>
-        <span class="section-subtitle">Recent News &amp; Milestones</span>
-      </div>
-
-      <div class="news-box">
-        <ul class="news-list">
-          <li class="news-item">
-            <span class="news-date">2026.12</span>
-            <span class="news-tag news-tag--paper">论文</span>
-            <span class="news-text">第一作者预印本上线 <span class="news-venue">IACR ePrint 2026/3251</span>：<a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener"><em>The First Practical Semi-Free-Start Collision for Full RIPEMD-128</em></a>（首次实现全轮 64 步 RIPEMD-128 半自由起始实际碰撞攻击）。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2026</span>
-            <span class="news-tag news-tag--honor">荣誉</span>
-            <span class="news-text">入选 <span class="news-honor">2026 年中国科协青年科技人才培育工程博士生专项计划</span>。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2026</span>
-            <span class="news-tag news-tag--honor">奖学金</span>
-            <span class="news-text">荣获 <span class="news-honor">2026 年博士生国家奖学金</span>（中华人民共和国教育部）。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2026.05</span>
-            <span class="news-tag news-tag--talk">报告</span>
-            <span class="news-text">在<strong>2026 年密码学沙龙 · 密码分析学生论坛</strong>（长沙）作题为 <em>Improved Semi-Free-Start Collision Attacks on RIPEMD-160</em> 的学术报告。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2026.03</span>
-            <span class="news-tag news-tag--talk">报告</span>
-            <span class="news-text">受邀在北京电子科技学院第十四期<strong>“精研讲堂”</strong>作题为《基于改进路线搜索的 37 步 SHA-256 碰撞攻击》的学术报告。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2026.02</span>
-            <span class="news-tag news-tag--paper">论文</span>
-            <span class="news-text">第一作者论文被密码学国际顶级会议 <span class="news-venue">EUROCRYPT 2026</span> 录用：<em>Collision Attacks on SHA-256 up to 37 Steps with Improved Trail Search</em>。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2025.12</span>
-            <span class="news-tag news-tag--talk">报告</span>
-            <span class="news-text">在新加坡<strong>南洋理工大学（NTU）</strong>物理与数学科学学院 MAS Seminar 作关于 RIPEMD-160 碰撞攻击的学术报告。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2025.08</span>
-            <span class="news-tag news-tag--paper">论文</span>
-            <span class="news-text">第一作者论文被密码学国际旗舰会议 <span class="news-venue">ASIACRYPT 2025</span> 录用：<em>Improved Semi-Free-Start Collision Attacks on RIPEMD-160</em>。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2025.06</span>
-            <span class="news-tag news-tag--grant">项目</span>
-            <span class="news-text">获批<strong>主持中央网信办创新资助计划项目</strong>：《密码算法高性能研究与实现》（2025.06&ndash;2026.06，经费 6 万元）。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2024</span>
-            <span class="news-tag news-tag--honor">奖学金</span>
-            <span class="news-text">荣获 <span class="news-honor">2024 年硕士生国家奖学金</span>（中华人民共和国教育部）。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2023.12</span>
-            <span class="news-tag news-tag--paper">论文</span>
-            <span class="news-text">第一作者论文发表于 <span class="news-venue">Inscrypt 2023</span>：<em>Full Round Distinguishing and Key-Recovery Attacks on SAND-2</em>。</span>
-          </li>
-          <li class="news-item">
-            <span class="news-date">2022.08</span>
-            <span class="news-tag news-tag--honor">竞赛</span>
-            <span class="news-text">获<strong>全国高校密码数学挑战赛二等奖</strong>（团队奖）。</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Publications -->
-    <section id="publications" class="section">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-accent"></span>
-          <h2 class="section-title">代表性论文</h2>
-        </div>
-        <span class="section-subtitle">完整列表参见 <a href="https://scholar.google.com/citations?user=fvBZw0oAAAAJ" target="_blank" rel="noopener">Google 学术 ↗</a></span>
-      </div>
-
-      <div class="pub-list">
-        <!-- RIPEMD-128 Full SFS Collision (ePrint 2026/3251) -->
-        <article class="pub-card">
-          <div class="pub-card__header">
-            <span class="venue-badge">IACR ePrint 2026/3251</span>
-            <span class="tier-tag">全轮实际碰撞突破 · Preprint</span>
-            <span class="pub-year-tag">2026</span>
-          </div>
-          <h3 class="pub-title">
-            <a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">The First Practical Semi-Free-Start Collision for Full RIPEMD-128</a>
-          </h3>
-          <p class="pub-authors">
-            <span class="me">Zhuolong Zhang</span>, Shiyao Chen, Guowei Liu, Chenhao Jia, Meiqin Wang
-          </p>
-          <p class="pub-venue-detail">
-            Cryptology ePrint Archive, Paper 2026/3251, 2026.
-          </p>
-          <div class="pub-actions">
-            <a class="pub-btn" href="https://eprint.iacr.org/2026/3251.pdf" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              <span>PDF</span>
-            </a>
-            <a class="pub-btn" href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              <span>ePrint 2026/3251</span>
-            </a>
-            <button type="button" class="pub-btn" data-bib-toggle="bib-rmd128">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span>BibTeX</span>
-            </button>
-          </div>
-          <div class="bibtex-drawer" id="bib-rmd128">
-            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
-<pre>@misc{cryptoeprint:2026/3251,
-  author       = {Zhuolong Zhang and Shiyao Chen and Guowei Liu and Chenhao Jia and Meiqin Wang},
-  title        = {The First Practical Semi-Free-Start Collision for Full {RIPEMD-128}},
-  howpublished = {Cryptology {ePrint} Archive, Paper 2026/3251},
-  year         = {2026},
-  url          = {https://eprint.iacr.org/2026/3251}
-}</pre>
-          </div>
-        </article>
-
-        <!-- EUROCRYPT 2026 -->
-        <article class="pub-card">
-          <div class="pub-card__header">
-            <span class="venue-badge">EUROCRYPT 2026</span>
-            <span class="tier-tag">IACR 三大旗舰 · CCF-A</span>
-            <span class="pub-year-tag">2026</span>
-          </div>
-          <h3 class="pub-title">
-            <a href="https://eprint.iacr.org/2026/232" target="_blank" rel="noopener">Collision Attacks on SHA-256 up to 37 Steps with Improved Trail Search</a>
-          </h3>
-          <p class="pub-authors">
-            <span class="me">Zhuolong Zhang</span>, Muzhou Li, Lei Gao, Meiqin Wang
-          </p>
-          <p class="pub-venue-detail">
-            45th Annual International Conference on the Theory and Applications of Cryptographic Techniques (EUROCRYPT 2026), pp. 91&ndash;120.
-          </p>
-          <div class="pub-actions">
-            <a class="pub-btn" href="https://eprint.iacr.org/2026/232.pdf" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              <span>PDF</span>
-            </a>
-            <a class="pub-btn" href="https://eprint.iacr.org/2026/232" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              <span>ePrint 2026/232</span>
-            </a>
-            <a class="pub-btn" href="/files/talks/2026-03-12-besti-sha256-slides.pdf" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-              <span>报告 PPT</span>
-            </a>
-            <button type="button" class="pub-btn" data-bib-toggle="bib-ec26">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span>BibTeX</span>
-            </button>
-          </div>
-          <div class="bibtex-drawer" id="bib-ec26">
-            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
-<pre>@inproceedings{ZhangLGW26,
-  author    = {Zhuolong Zhang and Muzhou Li and Lei Gao and Meiqin Wang},
-  title     = {Collision Attacks on {SHA-256} up to 37 Steps with Improved Trail Search},
-  booktitle = {Advances in Cryptology -- {EUROCRYPT} 2026},
-  pages     = {91--120},
-  year      = {2026}
-}</pre>
-          </div>
-        </article>
-
-        <!-- ASIACRYPT 2025 -->
-        <article class="pub-card">
-          <div class="pub-card__header">
-            <span class="venue-badge">ASIACRYPT 2025</span>
-            <span class="tier-tag">IACR 三大旗舰</span>
-            <span class="pub-year-tag">2025</span>
-          </div>
-          <h3 class="pub-title">
-            <a href="https://eprint.iacr.org/2025/1531" target="_blank" rel="noopener">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</a>
-          </h3>
-          <p class="pub-authors">
-            <span class="me">Zhuolong Zhang</span>, Muzhou Li, Haoyang Wang, Shiqi Hou, Wei Wang, Meiqin Wang
-          </p>
-          <p class="pub-venue-detail">
-            31st Annual International Conference on the Theory and Application of Cryptology and Information Security (ASIACRYPT 2025), pp. 221&ndash;252.
-          </p>
-          <div class="pub-actions">
-            <a class="pub-btn" href="https://eprint.iacr.org/2025/1531.pdf" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              <span>PDF</span>
-            </a>
-            <a class="pub-btn" href="https://eprint.iacr.org/2025/1531" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              <span>ePrint 2025/1531</span>
-            </a>
-            <a class="pub-btn" href="/files/talks/2026-05-24-cryptography-salon-ripemd160-slides.pdf" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-              <span>报告 PPT</span>
-            </a>
-            <button type="button" class="pub-btn" data-bib-toggle="bib-ac25">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span>BibTeX</span>
-            </button>
-          </div>
-          <div class="bibtex-drawer" id="bib-ac25">
-            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
-<pre>@inproceedings{ZhangLWHWW25,
-  author    = {Zhuolong Zhang and Muzhou Li and Haoyang Wang and Shiqi Hou and Wei Wang and Meiqin Wang},
-  title     = {Improved Semi-Free-Start Collision Attacks on {RIPEMD-160}},
-  booktitle = {Advances in Cryptology -- {ASIACRYPT} 2025},
-  pages     = {221--252},
-  year      = {2025}
-}</pre>
-          </div>
-        </article>
-
-        <!-- Inscrypt 2023 -->
-        <article class="pub-card">
-          <div class="pub-card__header">
-            <span class="venue-badge venue-badge--secondary">Inscrypt 2023</span>
-            <span class="pub-year-tag">2023</span>
-          </div>
-          <h3 class="pub-title">
-            <a href="https://eprint.iacr.org/2023/1697" target="_blank" rel="noopener">Full Round Distinguishing and Key-Recovery Attacks on SAND-2</a>
-          </h3>
-          <p class="pub-authors">
-            <span class="me">Zhuolong Zhang</span>, Shiyao Chen, Wei Wang, Meiqin Wang
-          </p>
-          <p class="pub-venue-detail">
-            19th International Conference on Information Security and Cryptology (Inscrypt 2023), pp. 230&ndash;250.
-          </p>
-          <div class="pub-actions">
-            <a class="pub-btn" href="https://eprint.iacr.org/2023/1697.pdf" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              <span>PDF</span>
-            </a>
-            <a class="pub-btn" href="https://eprint.iacr.org/2023/1697" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              <span>ePrint 2023/1697</span>
-            </a>
-            <button type="button" class="pub-btn" data-bib-toggle="bib-ins23">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span>BibTeX</span>
-            </button>
-          </div>
-          <div class="bibtex-drawer" id="bib-ins23">
-            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
-<pre>@inproceedings{ZhangCWW23,
-  author    = {Zhuolong Zhang and Shiyao Chen and Wei Wang and Meiqin Wang},
-  title     = {Full Round Distinguishing and Key-Recovery Attacks on {SAND-2}},
-  booktitle = {Information Security and Cryptology -- {Inscrypt} 2023},
-  pages     = {230--250},
-  year      = {2023}
-}</pre>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <!-- Research Projects -->
     <section id="projects" class="section">
       <div class="section-header">
@@ -670,7 +550,10 @@
           <div class="talk-main">
             <div class="talk-meta">
               <span class="talk-date">2026-05-24</span>
-              <span class="talk-loc">📍 中国 · 长沙</span>
+              <span class="talk-loc">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                中国 · 长沙
+              </span>
             </div>
             <h3 class="talk-title">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</h3>
             <p class="talk-venue">2026 年密码学沙龙 — 密码分析前沿论坛（学生论坛）</p>
@@ -685,7 +568,10 @@
           <div class="talk-main">
             <div class="talk-meta">
               <span class="talk-date">2026-03-12</span>
-              <span class="talk-loc">💻 线上特邀报告</span>
+              <span class="talk-loc">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                线上特邀报告
+              </span>
             </div>
             <h3 class="talk-title">基于改进路线搜索的 37 步 SHA-256 碰撞攻击</h3>
             <p class="talk-venue">北京电子科技学院 · 第十四期“精研讲堂”</p>
@@ -700,10 +586,13 @@
           <div class="talk-main">
             <div class="talk-meta">
               <span class="talk-date">2025-12-04</span>
-              <span class="talk-loc">📍 新加坡 · NTU</span>
+              <span class="talk-loc">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                新加坡 · 南洋理工大学 (NTU)
+              </span>
             </div>
             <h3 class="talk-title">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</h3>
-            <p class="talk-venue">新加坡南洋理工大学（Nanyang Technological University）物理与数学科学学院 MAS Seminar</p>
+            <p class="talk-venue">新加坡南洋理工大学物理与数学科学学院 MAS Seminar</p>
           </div>
           <a class="pub-btn" href="/files/talks/2025-12-04-ntu-ripemd160-slides.pdf" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -713,12 +602,169 @@
       </div>
     </section>
 
+    <!-- Research Interests -->
+    <section id="research" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">研究方向</h2>
+        </div>
+        <span class="section-subtitle">Symmetric-Key Cryptanalysis &amp; Design</span>
+      </div>
+
+      <div class="research-grid">
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 class="research-card__title">哈希函数与分组密码分析</h3>
+          </div>
+          <p class="research-card__desc">针对 ARX 及布尔结构国际标准杂凑函数（SHA-256、RIPEMD-128/160）与现代分组密码（SAND-2 等）开展抗碰撞、抗差分与抗线性攻击边界评估。</p>
+          <div class="research-tags">
+            <span class="research-tag">SHA-256</span>
+            <span class="research-tag">RIPEMD-128 / 160</span>
+            <span class="research-tag">SAND-2</span>
+          </div>
+        </article>
+
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="research-card__title">差分路径与局部碰撞自动化搜索</h3>
+          </div>
+          <p class="research-card__desc">结合 SAT/SMT、混合整数线性规划（MILP）等约束求解技术，构建精确刻画布尔函数比特条件与消息扩展局部碰撞的广义带符号差分搜索模型。</p>
+          <div class="research-tags">
+            <span class="research-tag">SAT / SMT</span>
+            <span class="research-tag">MILP</span>
+            <span class="research-tag">Local Collisions</span>
+          </div>
+        </article>
+
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            </div>
+            <h3 class="research-card__title">碰撞攻击、差分簇与消息修改</h3>
+          </div>
+          <p class="research-card__desc">探索实值碰撞与半自由起始（SFS）碰撞中的差分簇效应（Differential Clustering）、双分支条件消解机制与跨步自由度高效利用技术。</p>
+          <div class="research-tags">
+            <span class="research-tag">Practical Collisions</span>
+            <span class="research-tag">Message Modification</span>
+            <span class="research-tag">Differential Clustering</span>
+          </div>
+        </article>
+
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="research-card__title">对称密码原语设计与高性能实现</h3>
+          </div>
+          <p class="research-card__desc">从密码分析反哺组件设计准则，规避异构结构混用安全隐患，并开展现代对称密码算法的高性能工程化实现与安全性证明。</p>
+          <div class="research-tags">
+            <span class="research-tag">Cipher Design</span>
+            <span class="research-tag">High-Performance Impl</span>
+            <span class="research-tag">Provable Security</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- News Timeline -->
+    <section id="news" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">最新动态</h2>
+        </div>
+        <span class="section-subtitle">Recent News &amp; Milestones</span>
+      </div>
+
+      <div class="news-box">
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">2026.12</span>
+            <span class="news-tag news-tag--paper">论文</span>
+            <span class="news-text">第一作者预印本上线 <span class="news-venue">IACR ePrint 2026/3251</span>：<a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener"><em>The First Practical Semi-Free-Start Collision for Full RIPEMD-128</em></a>（首次在约 2.7 小时内实现全轮 64 步 RIPEMD-128 半自由起始实际碰撞）。</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026</span>
+            <span class="news-tag news-tag--honor">荣誉</span>
+            <span class="news-text">入选 <span class="news-honor">2026 年中国科协青年科技人才培育工程博士生专项计划</span>。</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026</span>
+            <span class="news-tag news-tag--honor">奖学金</span>
+            <span class="news-text">荣获 <span class="news-honor">2026 年博士生国家奖学金</span>（中华人民共和国教育部）。</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.05</span>
+            <span class="news-tag news-tag--talk">报告</span>
+            <span class="news-text">在<strong>2026 年密码学沙龙 · 密码分析学生论坛</strong>（长沙）作题为 <em>Improved Semi-Free-Start Collision Attacks on RIPEMD-160</em> 的学术报告。</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.03</span>
+            <span class="news-tag news-tag--talk">报告</span>
+            <span class="news-text">受邀在北京电子科技学院第十四期<strong>“精研讲堂”</strong>作题为《基于改进路线搜索的 37 步 SHA-256 碰撞攻击》的学术报告。</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.02</span>
+            <span class="news-tag news-tag--paper">论文</span>
+            <span class="news-text">第一作者论文被密码学国际顶级会议 <span class="news-venue">EUROCRYPT 2026</span> 录用：<em>Collision Attacks on SHA-256 up to 37 Steps with Improved Trail Search</em>。</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025.12</span>
+            <span class="news-tag news-tag--talk">报告</span>
+            <span class="news-text">在新加坡<strong>南洋理工大学（NTU）</strong>物理与数学科学学院 MAS Seminar 作关于 RIPEMD-160 碰撞攻击的学术报告。</span>
+          </li>
+          <li class="news-item news-extra news-hidden">
+            <span class="news-date">2025.08</span>
+            <span class="news-tag news-tag--paper">论文</span>
+            <span class="news-text">第一作者论文被密码学国际旗舰会议 <span class="news-venue">ASIACRYPT 2025</span> 录用：<em>Improved Semi-Free-Start Collision Attacks on RIPEMD-160</em>。</span>
+          </li>
+          <li class="news-item news-extra news-hidden">
+            <span class="news-date">2025.06</span>
+            <span class="news-tag news-tag--grant">项目</span>
+            <span class="news-text">获批<strong>主持中央网信办创新资助计划项目</strong>：《密码算法高性能研究与实现》（2025.06&ndash;2026.06，经费 6 万元）。</span>
+          </li>
+          <li class="news-item news-extra news-hidden">
+            <span class="news-date">2024</span>
+            <span class="news-tag news-tag--honor">奖学金</span>
+            <span class="news-text">荣获 <span class="news-honor">2024 年硕士生国家奖学金</span>（中华人民共和国教育部）。</span>
+          </li>
+          <li class="news-item news-extra news-hidden">
+            <span class="news-date">2023.12</span>
+            <span class="news-tag news-tag--paper">论文</span>
+            <span class="news-text">第一作者论文发表于 <span class="news-venue">Inscrypt 2023</span>：<em>Full Round Distinguishing and Key-Recovery Attacks on SAND-2</em>。</span>
+          </li>
+          <li class="news-item news-extra news-hidden">
+            <span class="news-date">2022.08</span>
+            <span class="news-tag news-tag--honor">竞赛</span>
+            <span class="news-text">获<strong>全国高校密码数学挑战赛二等奖</strong>（团队奖）。</span>
+          </li>
+        </ul>
+        <div class="news-toggle-wrap">
+          <button type="button" class="news-toggle-btn" id="news-toggle-btn" data-more="展开较早动态 (5)" data-less="收起较早动态">
+            <span>展开较早动态 (5)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <footer class="footer">
-      <div>© 2026 张卓龙 (Zhuolong Zhang) · 山东大学网络空间安全学院（青岛校区）</div>
-      <div class="footer__right">Last updated: 2026.12</div>
+      <div>© 2026 张卓龙 (Zhuolong Zhang) · 山东大学网络空间安全学院 · 密码与数字经济安全全国重点实验室</div>
+      <div class="footer__right">Qingdao, China · Updated 2026.12</div>
     </footer>
   </main>
 
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="返回顶部" title="返回顶部">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="/assets/js/main.js"></script>
 </body>
