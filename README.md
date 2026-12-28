@@ -1,18 +1,13 @@
-# Zhuolong Zhang's Academic Homepage
+﻿# Zhuolong Zhang / 张卓龙 — Academic Homepage
 
-Source files for [https://zhang-sdu.github.io](https://zhang-sdu.github.io).
+Personal academic website of **Zhuolong Zhang (张卓龙)**, Ph.D. Candidate at the School of Cyber Science and Technology, Shandong University.
 
-This site uses the Academic Pages / Minimal Mistakes Jekyll template under the MIT License.
+- **Chinese Homepage**: https://zhang-sdu.github.io/zh/
+- **English Homepage**: https://zhang-sdu.github.io/
 
-## Publishing
+## Local Preview
 
-Upload all files and folders in this repository to the root of the public GitHub repository `Zhang-SDU/Zhang-SDU.github.io`. GitHub Pages will build the site automatically.
-
-## Main content
-
-- `_config.yml`: site identity, profile links, and author information
-- `_pages/about.md` and `_pages/about-zh.md`: bilingual home pages
-- `_pages/publications*.md`: bilingual publication pages
-- `_pages/awards*.md`: bilingual awards pages
-- `images/Zhuolong.jpg`: profile image
-
+```bash
+python -m http.server 8000
+```
+Then visit http://localhost:8000/zh/ or http://localhost:8000/.

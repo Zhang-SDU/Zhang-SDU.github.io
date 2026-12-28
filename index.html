@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zhuolong Zhang (张卓龙) | Shandong University</title>
+  <meta name="description" content="Zhuolong Zhang (张卓龙), Ph.D. Candidate at the School of Cyber Science and Technology, Shandong University, advised by Prof. Meiqin Wang. Researching symmetric-key cryptanalysis and design.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Zhuolong Zhang · 张卓龙">
+  <meta property="og:title" content="Zhuolong Zhang (张卓龙) | Shandong University">
+  <meta property="og:description" content="Ph.D. Candidate at Shandong University · Symmetric-Key Cryptanalysis & Design">
+  <meta property="og:url" content="https://zhang-sdu.github.io/">
+  <meta property="og:image" content="https://zhang-sdu.github.io/images/Zhuolong.jpg">
+  <link rel="canonical" href="https://zhang-sdu.github.io/">
+  <link rel="alternate" hreflang="en" href="https://zhang-sdu.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://zhang-sdu.github.io/zh/">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="/images/sdu-logo.png">
+  <link rel="apple-touch-icon" href="/images/sdu-logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles & Early Theme Init -->
+  <script>
+    (function () {
+      var s = localStorage.getItem("zzl-theme");
+      var t = (s === "dark" || s === "light") ? s : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zhuolong Zhang",
+    "alternateName": "张卓龙",
+    "url": "https://zhang-sdu.github.io/",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "School of Cyber Science and Technology, Shandong University"
+    },
+    "sameAs": [
+      "https://scholar.google.com/citations?user=fvBZw0oAAAAJ",
+      "https://orcid.org/0009-0005-3643-5043",
+      "https://github.com/Zhang-SDU"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a class="brand" href="/">
+        <img class="brand__logo" src="/images/sdu-logo.png" alt="Shandong University">
+        <span>Zhuolong Zhang <span class="brand__sub">/ 张卓龙</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="active">About</a></li>
+          <li><a href="#honors">Honors</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#talks">Talks</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-icon" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg id="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn-lang" id="lang-switch" href="/zh/" title="切换至中文">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>中文</span>
+        </a>
+        <button class="btn-icon mobile-toggle" id="mobile-menu-btn" type="button" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / About Section -->
+    <section id="about" class="hero-card">
+      <div class="hero-watermark" aria-hidden="true">
+        SHA-256 :: 37/64 STEPS<br>
+        RIPEMD-160 :: SFS-COLLISION<br>
+        6a09e667 bb67ae85 3c6ef372
+      </div>
+
+      <div class="hero-grid">
+        <div class="avatar-wrap">
+          <div class="avatar-ring">
+            <img src="/images/Zhuolong.jpg" alt="Zhuolong Zhang">
+          </div>
+          <span class="location-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Qingdao, China
+          </span>
+        </div>
+
+        <div class="hero-content">
+          <div class="affiliation-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>School of Cyber Science &amp; Technology · Shandong University</span>
+          </div>
+
+          <h1 class="hero-name">
+            Zhuolong Zhang<span class="hero-name__alt">张卓龙</span>
+          </h1>
+          <p class="hero-role">Ph.D. Candidate · Advised by <a href="https://faculty.sdu.edu.cn/wangmeiqin/en/index.htm" target="_blank" rel="noopener">Prof. Meiqin Wang</a></p>
+
+          <div class="highlight-strip">
+            <span class="chip chip--gold">🏆 CAST Young Elite Scientists Program — PhD (2026)</span>
+            <span class="chip chip--gold">🏆 Doctoral National Scholarship (2026)</span>
+            <span class="chip chip--crypto">EUROCRYPT '26</span>
+            <span class="chip chip--crypto">ASIACRYPT '25</span>
+          </div>
+
+          <div class="hero-bio">
+            <p>
+              I am a Ph.D. candidate at the <a href="https://cst.qd.sdu.edu.cn/" target="_blank" rel="noopener">School of Cyber Science and Technology, Shandong University</a> (Qingdao Campus), fortunate to be advised by <a href="https://faculty.sdu.edu.cn/wangmeiqin/en/index.htm" target="_blank" rel="noopener">Prof. Meiqin Wang</a>. Since joining Shandong University in 2023, my research has focused on the <strong>analysis and design of symmetric-key cryptography</strong>.
+            </p>
+            <p>
+              My work investigates both the concrete security evaluation and principled design of symmetric-key primitives—particularly standardized cryptographic hash functions such as <strong>SHA-256</strong> and <strong>RIPEMD-160</strong>, alongside modern block ciphers. By uniting <strong>automated constraint-solving trail search (SAT/SMT, MILP)</strong> with dedicated <strong>differential cryptanalysis, collision attacks, and message-modification techniques</strong>, my first-author works have been published at premier IACR flagship conferences including <strong>EUROCRYPT 2026</strong> and <strong>ASIACRYPT 2025</strong>.
+            </p>
+          </div>
+
+          <div class="social-bar">
+            <button type="button" class="social-btn social-btn--primary" data-copy-email="zhuolongzhang@mail.sdu.edu.cn" title="Click to copy email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>zhuolongzhang@mail.sdu.edu.cn</span>
+            </button>
+
+            <a class="social-btn" href="https://scholar.google.com/citations?user=fvBZw0oAAAAJ" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>Google Scholar</span>
+            </a>
+
+            <a class="social-btn" href="https://orcid.org/0009-0005-3643-5043" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="9" y1="9" x2="9" y2="16"/><circle cx="9" cy="6.5" r="0.5" fill="currentColor"/><path d="M12 9h2.5a3.5 3.5 0 0 1 0 7H12V9z"/></svg>
+              <span>ORCID</span>
+            </a>
+
+            <a class="social-btn" href="https://github.com/Zhang-SDU" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honors & Awards -->
+    <section id="honors" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">Honors &amp; Awards</h2>
+        </div>
+        <span class="section-subtitle">Fellowships &amp; Scholarships</span>
+      </div>
+
+      <div class="honors-grid">
+        <article class="honor-card honor-card--featured">
+          <div class="honor-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="honor-body">
+            <div class="honor-meta">
+              <span class="honor-year">2026</span>
+              <span class="honor-badge-new">National Talent Program</span>
+            </div>
+            <h3 class="honor-title">CAST Young Elite Scientists Sponsorship Program (Doctoral Student Special Program)</h3>
+            <p class="honor-org">China Association for Science and Technology (中国科协青年科技人才培育工程博士生专项计划)</p>
+          </div>
+        </article>
+
+        <article class="honor-card honor-card--featured">
+          <div class="honor-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div class="honor-body">
+            <div class="honor-meta">
+              <span class="honor-year">2026</span>
+              <span class="honor-badge-new">Highest National Honor</span>
+            </div>
+            <h3 class="honor-title">National Scholarship for Doctoral Students</h3>
+            <p class="honor-org">Ministry of Education of the People's Republic of China (博士生国家奖学金)</p>
+          </div>
+        </article>
+
+        <article class="honor-card">
+          <div class="honor-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div class="honor-body">
+            <div class="honor-meta">
+              <span class="honor-year">2024</span>
+            </div>
+            <h3 class="honor-title">National Scholarship for Master's Students</h3>
+            <p class="honor-org">Ministry of Education of the People's Republic of China (硕士生国家奖学金)</p>
+          </div>
+        </article>
+
+        <article class="honor-card">
+          <div class="honor-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          </div>
+          <div class="honor-body">
+            <div class="honor-meta">
+              <span class="honor-year">2022</span>
+            </div>
+            <h3 class="honor-title">Second Prize, National College Cryptography Mathematics Challenge</h3>
+            <p class="honor-org">National Competition · Team Award</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Research Interests -->
+    <section id="research" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">Research Interests</h2>
+        </div>
+        <span class="section-subtitle">Symmetric-Key Cryptanalysis &amp; Design</span>
+      </div>
+
+      <div class="research-grid">
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 class="research-card__title">Cryptanalysis of Hash Functions &amp; Block Ciphers</h3>
+          </div>
+          <p class="research-card__desc">Evaluating the collision and differential security margins of ARX and Boolean hash primitives (e.g., SHA-256, RIPEMD-160) and modern lightweight block ciphers.</p>
+          <div class="research-tags">
+            <span class="research-tag">SHA-256</span>
+            <span class="research-tag">RIPEMD-160</span>
+            <span class="research-tag">ARX / Block Ciphers</span>
+          </div>
+        </article>
+
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="research-card__title">Automated Differential Trail Search</h3>
+          </div>
+          <p class="research-card__desc">Designing SAT/SMT, MILP, and dedicated constraint-solving models to discover optimal signed differential characteristics across highly nonlinear rounds.</p>
+          <div class="research-tags">
+            <span class="research-tag">SAT / SMT</span>
+            <span class="research-tag">MILP</span>
+            <span class="research-tag">Signed Differential Trails</span>
+          </div>
+        </article>
+
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            </div>
+            <h3 class="research-card__title">Collision Attacks &amp; Message Modification</h3>
+          </div>
+          <p class="research-card__desc">Advancing real collision and semi-free-start (SFS) collision attacks via multi-step message modification and systematic degree-of-freedom utilization.</p>
+          <div class="research-tags">
+            <span class="research-tag">Collision Attacks</span>
+            <span class="research-tag">Message Modification</span>
+            <span class="research-tag">DoF Utilization</span>
+          </div>
+        </article>
+
+        <article class="research-card">
+          <div class="research-card__top">
+            <div class="research-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="research-card__title">Design &amp; Security of Symmetric Primitives</h3>
+          </div>
+          <p class="research-card__desc">Constructing full-round distinguishers, key-recovery attacks, and provable security bounds to guide the design of resilient symmetric-key primitives.</p>
+          <div class="research-tags">
+            <span class="research-tag">Key Recovery</span>
+            <span class="research-tag">Distinguishers</span>
+            <span class="research-tag">Security Margins</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- News Timeline -->
+    <section id="news" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">News</h2>
+        </div>
+        <span class="section-subtitle">Recent Updates &amp; Milestones</span>
+      </div>
+
+      <div class="news-box">
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">2026</span>
+            <span class="news-tag news-tag--honor">Honor</span>
+            <span class="news-text">Selected for the <span class="news-honor">CAST Young Elite Scientists Sponsorship Program for Doctoral Students</span> (2026).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026</span>
+            <span class="news-tag news-tag--honor">Award</span>
+            <span class="news-text">Awarded the <span class="news-honor">2026 National Scholarship for Doctoral Students</span>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.05</span>
+            <span class="news-tag news-tag--talk">Talk</span>
+            <span class="news-text">Presented <em>Improved Semi-Free-Start Collision Attacks on RIPEMD-160</em> at the <strong>2026 Cryptography Salon</strong> in Changsha, China.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.03</span>
+            <span class="news-tag news-tag--talk">Talk</span>
+            <span class="news-text">Gave an invited talk on 37-step SHA-256 collision attacks at <strong>Jingyan Lecture Hall (No. 14)</strong>, BESTI.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.02</span>
+            <span class="news-tag news-tag--paper">Paper</span>
+            <span class="news-text">Paper accepted to <span class="news-venue">EUROCRYPT 2026</span>: <em>Collision Attacks on SHA-256 up to 37 Steps with Improved Trail Search</em>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025.12</span>
+            <span class="news-tag news-tag--talk">Talk</span>
+            <span class="news-text">Presented our RIPEMD-160 cryptanalysis work at the <strong>MAS Seminar, Nanyang Technological University (NTU)</strong>, Singapore.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2025.08</span>
+            <span class="news-tag news-tag--paper">Paper</span>
+            <span class="news-text">Paper accepted to <span class="news-venue">ASIACRYPT 2025</span>: <em>Improved Semi-Free-Start Collision Attacks on RIPEMD-160</em>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2024</span>
+            <span class="news-tag news-tag--honor">Award</span>
+            <span class="news-text">Awarded the <span class="news-honor">2024 National Scholarship for Master's Students</span> (Ministry of Education of China).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2023.12</span>
+            <span class="news-tag news-tag--paper">Paper</span>
+            <span class="news-text">Paper published at <span class="news-venue">Inscrypt 2023</span>: <em>Full Round Distinguishing and Key-Recovery Attacks on SAND-2</em>.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2022.08</span>
+            <span class="news-tag news-tag--honor">Contest</span>
+            <span class="news-text">Won the <strong>Second Prize</strong> in the National College Cryptography Mathematics Challenge (Team Award).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">Publications</h2>
+        </div>
+        <span class="section-subtitle">Full list on <a href="https://scholar.google.com/citations?user=fvBZw0oAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></span>
+      </div>
+
+      <div class="pub-list">
+        <!-- EUROCRYPT 2026 -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge">EUROCRYPT 2026</span>
+            <span class="tier-tag">IACR Flagship · CCF-A</span>
+            <span class="pub-year-tag">2026</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2026/232" target="_blank" rel="noopener">Collision Attacks on SHA-256 up to 37 Steps with Improved Trail Search</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Muzhou Li, Lei Gao, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            45th Annual International Conference on the Theory and Applications of Cryptographic Techniques (EUROCRYPT 2026), pp. 91&ndash;120.
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/232.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/232" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2026/232</span>
+            </a>
+            <a class="pub-btn" href="/files/talks/2026-03-12-besti-sha256-slides.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span>Slides</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-ec26">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-ec26">
+            <button type="button" class="bibtex-copy" data-bib-copy>Copy</button>
+<pre>@inproceedings{ZhangLGW26,
+  author    = {Zhuolong Zhang and Muzhou Li and Lei Gao and Meiqin Wang},
+  title     = {Collision Attacks on {SHA-256} up to 37 Steps with Improved Trail Search},
+  booktitle = {Advances in Cryptology -- {EUROCRYPT} 2026},
+  pages     = {91--120},
+  year      = {2026}
+}</pre>
+          </div>
+        </article>
+
+        <!-- ASIACRYPT 2025 -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge">ASIACRYPT 2025</span>
+            <span class="tier-tag">IACR Flagship</span>
+            <span class="pub-year-tag">2025</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2025/1531" target="_blank" rel="noopener">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Muzhou Li, Haoyang Wang, Shiqi Hou, Wei Wang, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            31st Annual International Conference on the Theory and Application of Cryptology and Information Security (ASIACRYPT 2025), pp. 221&ndash;252.
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2025/1531.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2025/1531" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2025/1531</span>
+            </a>
+            <a class="pub-btn" href="/files/talks/2026-05-24-cryptography-salon-ripemd160-slides.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span>Slides</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-ac25">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-ac25">
+            <button type="button" class="bibtex-copy" data-bib-copy>Copy</button>
+<pre>@inproceedings{ZhangLWHWW25,
+  author    = {Zhuolong Zhang and Muzhou Li and Haoyang Wang and Shiqi Hou and Wei Wang and Meiqin Wang},
+  title     = {Improved Semi-Free-Start Collision Attacks on {RIPEMD-160}},
+  booktitle = {Advances in Cryptology -- {ASIACRYPT} 2025},
+  pages     = {221--252},
+  year      = {2025}
+}</pre>
+          </div>
+        </article>
+
+        <!-- Inscrypt 2023 -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge venue-badge--secondary">Inscrypt 2023</span>
+            <span class="pub-year-tag">2023</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2023/1697" target="_blank" rel="noopener">Full Round Distinguishing and Key-Recovery Attacks on SAND-2</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Shiyao Chen, Wei Wang, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            19th International Conference on Information Security and Cryptology (Inscrypt 2023), pp. 230&ndash;250.
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2023/1697.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2023/1697" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2023/1697</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-ins23">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-ins23">
+            <button type="button" class="bibtex-copy" data-bib-copy>Copy</button>
+<pre>@inproceedings{ZhangCWW23,
+  author    = {Zhuolong Zhang and Shiyao Chen and Wei Wang and Meiqin Wang},
+  title     = {Full Round Distinguishing and Key-Recovery Attacks on {SAND-2}},
+  booktitle = {Information Security and Cryptology -- {Inscrypt} 2023},
+  pages     = {230--250},
+  year      = {2023}
+}</pre>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Talks -->
+    <section id="talks" class="section">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-accent"></span>
+          <h2 class="section-title">Invited &amp; Conference Talks</h2>
+        </div>
+        <span class="section-subtitle">Academic Presentations</span>
+      </div>
+
+      <div class="talks-list">
+        <article class="talk-card">
+          <div class="talk-main">
+            <div class="talk-meta">
+              <span class="talk-date">2026-05-24</span>
+              <span class="talk-loc">📍 Changsha, China</span>
+            </div>
+            <h3 class="talk-title">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</h3>
+            <p class="talk-venue">2026 Cryptography Salon — Frontier Forum on Cryptanalysis (Student Forum)</p>
+          </div>
+          <a class="pub-btn" href="/files/talks/2026-05-24-cryptography-salon-ripemd160-slides.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Slides PDF</span>
+          </a>
+        </article>
+
+        <article class="talk-card">
+          <div class="talk-main">
+            <div class="talk-meta">
+              <span class="talk-date">2026-03-12</span>
+              <span class="talk-loc">💻 Online Seminar</span>
+            </div>
+            <h3 class="talk-title">Collision Attacks on SHA-256 up to 37 Steps with Improved Trail Search</h3>
+            <p class="talk-venue">Jingyan Lecture Hall (No. 14), Beijing Electronic Science and Technology Institute (BESTI)</p>
+          </div>
+          <a class="pub-btn" href="/files/talks/2026-03-12-besti-sha256-slides.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Slides PDF</span>
+          </a>
+        </article>
+
+        <article class="talk-card">
+          <div class="talk-main">
+            <div class="talk-meta">
+              <span class="talk-date">2025-12-04</span>
+              <span class="talk-loc">📍 Singapore · NTU</span>
+            </div>
+            <h3 class="talk-title">Improved Semi-Free-Start Collision Attacks on RIPEMD-160</h3>
+            <p class="talk-venue">MAS Seminar, School of Physical and Mathematical Sciences, Nanyang Technological University</p>
+          </div>
+          <a class="pub-btn" href="/files/talks/2025-12-04-ntu-ripemd160-slides.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Slides PDF</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© 2026 Zhuolong Zhang (张卓龙) · School of Cyber Science and Technology, Shandong University</div>
+      <div class="footer__right">Last updated: Dec 2026</div>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
