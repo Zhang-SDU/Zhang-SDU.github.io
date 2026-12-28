@@ -178,13 +178,13 @@
       <div class="milestones-grid">
         <article class="milestone-card milestone-card--broken">
           <div class="milestone-top">
-            <span class="milestone-cipher">RIPEMD-128</span>
+            <a class="milestone-cipher" href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">RIPEMD-128 ↗</a>
             <span class="milestone-status milestone-status--broken">64 / 64 步 · 全轮攻破</span>
           </div>
           <div class="milestone-bar" aria-hidden="true">
             <div class="milestone-bar__fill milestone-bar__fill--full" style="width: 100%"></div>
           </div>
-          <p class="milestone-desc">实现 ISO/IEC 国际标准杂凑函数 RIPEMD-128 的<strong>首个全轮（64 步）半自由起始（SFS）实际碰撞攻击</strong>，给出可验证的实值碰撞消息对。</p>
+          <p class="milestone-desc">实现 ISO/IEC 国际标准杂凑函数 RIPEMD-128 的<strong>首个全轮（64 步）半自由起始（SFS）实际碰撞攻击</strong>，给出可验证的实值碰撞消息对（<a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">ePrint 2026/3251</a>）。</p>
         </article>
 
         <article class="milestone-card milestone-card--broken">
@@ -375,6 +375,11 @@
       <div class="news-box">
         <ul class="news-list">
           <li class="news-item">
+            <span class="news-date">2026.12</span>
+            <span class="news-tag news-tag--paper">论文</span>
+            <span class="news-text">第一作者预印本上线 <span class="news-venue">IACR ePrint 2026/3251</span>：<a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener"><em>The First Practical Semi-Free-Start Collision for Full RIPEMD-128</em></a>（首次实现全轮 64 步 RIPEMD-128 半自由起始实际碰撞攻击）。</span>
+          </li>
+          <li class="news-item">
             <span class="news-date">2026</span>
             <span class="news-tag news-tag--honor">荣誉</span>
             <span class="news-text">入选 <span class="news-honor">2026 年中国科协青年科技人才培育工程博士生专项计划</span>。</span>
@@ -439,6 +444,48 @@
       </div>
 
       <div class="pub-list">
+        <!-- RIPEMD-128 Full SFS Collision (ePrint 2026/3251) -->
+        <article class="pub-card">
+          <div class="pub-card__header">
+            <span class="venue-badge">IACR ePrint 2026/3251</span>
+            <span class="tier-tag">全轮实际碰撞突破 · Preprint</span>
+            <span class="pub-year-tag">2026</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">The First Practical Semi-Free-Start Collision for Full RIPEMD-128</a>
+          </h3>
+          <p class="pub-authors">
+            <span class="me">Zhuolong Zhang</span>, Shiyao Chen, Guowei Liu, Chenhao Jia, Meiqin Wang
+          </p>
+          <p class="pub-venue-detail">
+            Cryptology ePrint Archive, Paper 2026/3251, 2026.
+          </p>
+          <div class="pub-actions">
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/3251.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>PDF</span>
+            </a>
+            <a class="pub-btn" href="https://eprint.iacr.org/2026/3251" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>ePrint 2026/3251</span>
+            </a>
+            <button type="button" class="pub-btn" data-bib-toggle="bib-rmd128">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>BibTeX</span>
+            </button>
+          </div>
+          <div class="bibtex-drawer" id="bib-rmd128">
+            <button type="button" class="bibtex-copy" data-bib-copy>复制</button>
+<pre>@misc{cryptoeprint:2026/3251,
+  author       = {Zhuolong Zhang and Shiyao Chen and Guowei Liu and Chenhao Jia and Meiqin Wang},
+  title        = {The First Practical Semi-Free-Start Collision for Full {RIPEMD-128}},
+  howpublished = {Cryptology {ePrint} Archive, Paper 2026/3251},
+  year         = {2026},
+  url          = {https://eprint.iacr.org/2026/3251}
+}</pre>
+          </div>
+        </article>
+
         <!-- EUROCRYPT 2026 -->
         <article class="pub-card">
           <div class="pub-card__header">
