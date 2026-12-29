@@ -318,22 +318,6 @@ a:hover {
   background: linear-gradient(90deg, var(--accent-sdu) 0%, var(--accent-primary) 52%, var(--accent-gold) 100%);
 }
 
-/* Decorative Cryptographic Hex Watermark */
-.hero-watermark {
-  position: absolute;
-  top: 18px;
-  right: 26px;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-  opacity: 0.35;
-  user-select: none;
-  pointer-events: none;
-  text-align: right;
-  line-height: 1.45;
-}
-
 .hero-grid {
   display: grid;
   grid-template-columns: 200px 1fr;
